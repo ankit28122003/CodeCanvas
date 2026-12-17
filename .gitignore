@@ -4,3 +4,4 @@ dist
 .data
 .DS_Store
 npm-debug.log*
+README.md
